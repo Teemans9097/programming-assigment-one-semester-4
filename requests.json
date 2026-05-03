@@ -1,0 +1,50 @@
+{
+    "REQ1": {
+        "user": "Samba",
+        "book_id": "B001",
+        "status": "approved",
+        "date": "2026-05-03 22:26:29.930402"
+    },
+    "REQ2": {
+        "user": "John",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:26:29.937229"
+    },
+    "REQ3": {
+        "user": "Samba",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:30:32.505416"
+    },
+    "REQ4": {
+        "user": "John",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:30:32.507561"
+    },
+    "REQ5": {
+        "user": "Samba",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:31:58.305541"
+    },
+    "REQ6": {
+        "user": "John",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:31:58.309666"
+    },
+    "REQ7": {
+        "user": "Samba",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:48:28.029645"
+    },
+    "REQ8": {
+        "user": "John",
+        "book_id": "B001",
+        "status": "pending",
+        "date": "2026-05-03 22:48:28.031879"
+    }
+}
