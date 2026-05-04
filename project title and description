@@ -1,0 +1,6 @@
+📌 Project Title
+Asynchronous Library Management System Using Python (Asyncio)
+📌 Project Description
+This project is a Library Management System developed using Python with asynchronous programming (asyncio). It simulates how an API-based system works by allowing multiple users to interact with the system at the same time without delays.
+The system enables user registration, book management, borrowing requests, admin approval, and book returns. It also includes a waiting list feature for handling situations where books are not available. Data is stored using JSON files, making the system lightweight and easy to manage.
+Overall, the project demonstrates the use of object-oriented programming and asynchronous execution to build an efficient and realistic library system.
